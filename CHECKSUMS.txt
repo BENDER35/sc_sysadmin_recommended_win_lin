@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+3d2b5c692924eb520ffbc6e97c9e1837200fb69edebe1c54d54a858aa3633aaf  sc_sysadmin_recommended_win_lin_v1.0.0.zip
+6f6f35e7042585f960b658836085c153fda8a21625f96627f3cdad32907f1180  install_sysadmin_recommended.ps1
